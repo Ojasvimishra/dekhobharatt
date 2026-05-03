@@ -39,6 +39,7 @@ import Scene3D from './components/Scene3D';
 import './dekhoindia-styles.css';
 import './login-styles.css';
 import { LogOut } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 const App = () => {
   // State: Tracking the current location in the N-ary Tree
@@ -823,6 +824,7 @@ const App = () => {
           </motion.div>
         )}
       </AnimatePresence>
+      <Analytics />
     </div>
   );
 };
